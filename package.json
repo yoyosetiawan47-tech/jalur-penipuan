@@ -6,7 +6,7 @@
     "probe": "node scripts/probe.mjs",
     "studio": "remotion studio src/index.ts",
     "draft": "npm run probe && remotion render src/index.ts Explainer out/draft.mp4 --codec=h264 --scale=0.5 --crf=28",
-    "render": "npm run probe && remotion render src/index.ts Explainer out/raw.mp4 --codec=h264 --crf=18 && node scripts/master.mjs"
+    "render": "npm run probe && remotion render src/index.ts Explainer out/raw.mp4 --codec=h264 --crf=20 --x264-preset=veryfast --image-format=jpeg --jpeg-quality=85 --concurrency=100% && node scripts/master.mjs"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.1",
