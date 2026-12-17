@@ -1,0 +1,92 @@
+{
+  "fps": 30,
+  "title": "Jalur Penipuan",
+  "brand": { "logoText": "LOGO", "handle": "namakanal" },
+  "scenes": [
+    {
+      "id": "s01", "audio": "s01.mp3", "fallbackSec": 7, "bg": "phone",
+      "camera": { "zoom": [1, 1.12], "panX": [0, -8], "panY": [0, -6] },
+      "credit": "Ilustrasi",
+      "intro": { "headline": "Uang hasil penipuan bisa pindah tangan dalam satu jam", "sub": "Dan korbannya, bukan orang bodoh. Ini jalurnya.", "hl": "bukan orang bodoh" },
+      "narasi": "Uang hasil penipuan bisa berpindah tangan, hanya dalam satu jam. Dan korbannya, bukan orang bodoh."
+    },
+    {
+      "id": "s02", "audio": "s02.mp3", "fallbackSec": 12, "bg": "network",
+      "camera": { "zoom": [1, 1.08], "panX": [0, 12], "panY": [0, -10] },
+      "tag": "Data OJK · per 30 Nov 2026", "credit": "Ilustrasi",
+      "hero": { "label": "Laporan diterima IASC", "value": 780706 },
+      "lower": { "tag": "Oktober 2026", "title": "Rata-rata lebih dari 1.200 laporan baru per hari", "tone": "dark" },
+      "source": "Sumber: OJK / Indonesia Anti-Scam Centre, sejak 22 Nov 2024",
+      "narasi": "Sejak dibuka November dua ribu dua puluh empat, Indonesia Anti-Scam Centre milik OJK sudah menerima lebih dari tujuh ratus delapan puluh ribu laporan. Bulan Oktober saja, rata-rata lebih dari seribu dua ratus laporan baru, setiap hari."
+    },
+    {
+      "id": "s03", "audio": "s03.mp3", "fallbackSec": 14, "bg": "board",
+      "camera": { "zoom": [1, 1.25], "panX": [0, -20], "panY": [0, -14] },
+      "tag": "Modus terbanyak", "credit": "Ilustrasi",
+      "hero": { "label": "Laporan jual beli online", "value": 53928 },
+      "cards": [
+        { "tag": "Jual beli online · rata-rata rugi", "value": "Rp18,33 juta", "tone": "dark" },
+        { "tag": "Mengaku pihak lain · rata-rata rugi", "value": "Rp42,04 juta", "tone": "light" }
+      ],
+      "source": "Sumber: OJK / IASC, periode Nov 2024 – 15 Okt 2025",
+      "narasi": "Yang terbanyak: jual beli online. Sampai Oktober dua ribu dua puluh lima, OJK mencatat lima puluh tiga ribu laporan, dengan rata-rata rugi delapan belas juta per korban. Modus mengaku pihak lain, rata-rata ruginya empat puluh dua juta."
+    },
+    {
+      "id": "s04", "audio": "s04.mp3", "fallbackSec": 13, "bg": "phone",
+      "camera": { "zoom": [1, 1.3], "panX": [0, 0], "panY": [0, -20] },
+      "tag": "File APK via WhatsApp", "credit": "Ilustrasi",
+      "caption": { "kicker": "Cara kerja", "text": "Pelaku tidak membobol sistem. Mereka [[membujuk manusianya]]" },
+      "lower": { "tag": "Penyamaran yang dilaporkan", "title": "Undangan pernikahan · surat tilang · resi paket", "tone": "light", "bottom": 40 },
+      "narasi": "Pelaku tidak membobol sistem. Mereka membujuk manusianya. Lewat file APK di WhatsApp, yang menyamar jadi undangan pernikahan, surat tilang, atau resi paket. Ingat, kode OTP tidak boleh dibagikan, pada siapa pun."
+    },
+    {
+      "id": "s05", "audio": "s05.mp3", "fallbackSec": 11, "bg": "flow",
+      "camera": { "zoom": [1, 1.1], "panX": [0, 10], "panY": [0, 0] },
+      "tag": "Jejak uang", "credit": "Ilustrasi",
+      "hero": { "label": "Rekening dilaporkan", "value": 1583947 },
+      "lower": { "tag": "Perhitungan dari data IASC", "title": "Rata-rata 2 rekening di setiap laporan", "sub": "1.583.947 rekening ÷ 780.706 laporan ≈ 2,03", "tone": "dark" },
+      "source": "Sumber: OJK / IASC, per 30 Nov 2026",
+      "narasi": "Setelah uang masuk, ia segera dipindahkan. Sekitar satu koma enam juta rekening dilaporkan, dalam tujuh ratus delapan puluh ribu laporan. Rata-rata, dua rekening di setiap kasus."
+    },
+    {
+      "id": "s06", "audio": "s06.mp3", "fallbackSec": 12, "bg": "grid",
+      "camera": { "zoom": [1, 1.06], "panX": [0, 0], "panY": [0, 0] },
+      "tag": "Pemblokiran", "credit": "Ilustrasi",
+      "hero": { "label": "Rekening diblokir", "value": 792397 },
+      "cards": [
+        { "tag": "Dana korban diblokir", "value": "Rp950,98 miliar", "tone": "dark" },
+        { "tag": "Dana sudah kembali", "value": "Rp210,89 miliar", "tone": "light" }
+      ],
+      "source": "Sumber: OJK / IASC, per 30 Nov 2026 (dana kembali dari rekening di 24 bank)",
+      "narasi": "Hampir delapan ratus ribu rekening sudah diblokir. Dana korban yang tertahan, sekitar sembilan ratus lima puluh miliar rupiah. Yang sudah kembali ke korban: dua ratus sepuluh miliar. Dua puluh dua persen."
+    },
+    {
+      "id": "s07", "audio": "s07.mp3", "fallbackSec": 9, "bg": "night",
+      "camera": { "zoom": [1, 1.15], "panX": [0, -10], "panY": [0, 0] },
+      "tag": "Kenapa sekecil itu?", "credit": "Ilustrasi",
+      "caption": { "kicker": "Batas waktu", "text": "Laporan dalam [[1 jam pertama]]: kurang dari 1%" },
+      "bar": { "label": "Kembali 22%", "fill": 0.22 },
+      "source": "Sumber: OJK (pernyataan akhir 2025, ±300 ribu laporan); pengembalian per 30 Nov 2026",
+      "narasi": "Kenapa sekecil itu? Karena uang cepat pergi. Laporan yang masuk dalam satu jam pertama, menurut OJK, tidak sampai satu persen."
+    },
+    {
+      "id": "s08", "audio": "s08.mp3", "fallbackSec": 13, "bg": "network",
+      "camera": { "zoom": [1, 1.1], "panX": [0, 0], "panY": [0, -8] },
+      "tag": "Langkah darurat", "credit": "Ilustrasi",
+      "list": [
+        { "tag": "Langkah 1", "title": "Hubungi bank kamu sekarang juga" },
+        { "tag": "Langkah 2", "title": "Lapor: iasc.ojk.go.id" },
+        { "tag": "Langkah 3", "title": "Laporkan rekening pelaku: cekrekening.id" }
+      ],
+      "narasi": "Jadi kalau sudah telanjur: hubungi bank kamu sekarang juga. Lalu lapor di I-A-S-C titik O-J-K titik go titik id. Catat juga rekening pelaku, dan laporkan di cek rekening titik id."
+    },
+    {
+      "id": "s09", "audio": "s09.mp3", "fallbackSec": 10, "bg": "night", "tail": 1.2,
+      "camera": { "zoom": [1, 1.1], "panX": [0, 6], "panY": [0, 0] },
+      "credit": "Ilustrasi",
+      "caption": { "kicker": "Bukan soal pintar atau bodoh", "text": "Soal siapa yang sempat [[berpikir dulu]]" },
+      "source": "Sumber: OJK / Indonesia Anti-Scam Centre, data hingga 30 Nov 2026",
+      "narasi": "Ini bukan soal pintar atau bodoh. Ini soal siapa yang sempat berpikir, sebelum menekan tombol. Modus apa yang pernah kamu temui? Tulis di komentar."
+    }
+  ]
+}
