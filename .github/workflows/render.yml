@@ -1,0 +1,26 @@
+name: render
+on:
+  workflow_dispatch:
+  push:
+    paths: ['scenes.json', 'public/audio/**', 'src/**']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: Dependensi sistem (ffmpeg + library Chrome)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0t64 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2t64 libatk-bridge2.0-0t64
+      - run: npm install --no-audit --no-fund
+      - run: npm run render
+      - uses: actions/upload-artifact@v4
+        with: { name: video, path: out/video.mp4, retention-days: 14 }
+      - name: Rilis (tautan unduh tetap)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "render-${{ github.run_number }}" out/video.mp4 --title "Render #${{ github.run_number }}" --notes "Dirender otomatis dari scenes.json"
